@@ -13,6 +13,18 @@ IFPR, Centro de Referência Ponta Grossa. Técnico em Informática Integrado ao 
 
 O VetAgenda foi criado para uma clínica veterinária que organiza seus horários por WhatsApp e agenda de papel. Esse método pode causar conflitos de horário e dificultar a consulta dos atendimentos do dia. O sistema centraliza os dados de tutores, animais, veterinários e consultas, facilitando a organização da agenda. A secretária poderá realizar e consultar os agendamentos, enquanto os veterinários poderão acompanhar seus horários.
 
+## Demonstração
+
+A tela principal do protótipo é o formulário de agendamento, utilizado pela Secretária para informar os dados necessários à consulta.
+
+**Figura — Tela principal do VetAgenda: Agendar consulta.**
+
+![Tela principal do VetAgenda](prototipos/tela-1.png)
+
+**Fonte:** Elaborado pela autora (2026).
+
+O protótipo navegável está disponível no [Figma — VetAgenda](https://www.figma.com/design/MFNmjmfzOT9kFjaNAnRxu6/PROTOTIPO-VETAGENDA?node-id=0-1&t=J24l9UDouscsRTm2-1).
+
 ## Documento do projeto
 
 A numeração é a do modelo de trabalho do IFPR. As seções que não fazem parte desta entrega permanecem com o cadeado, conforme a orientação da atividade.
