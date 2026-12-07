@@ -35,21 +35,26 @@ A numeração é a do modelo de trabalho do IFPR. As seções que não fazem par
 
 > 🔒 Seções 3.2 e 3.3 serão desenvolvidas em Projeto e Desenvolvimento de Sistemas, conforme a orientação da entrega.
 
-## Demonstração
+## Protótipo de interface
 
-A tela principal apresenta a agenda de consultas, com os atendimentos registrados e o acesso para iniciar um novo agendamento.
+O protótipo representa o fluxo principal do UC04 — Agendar consulta, com três telas: formulário de agendamento, agenda de consultas e confirmação do agendamento.
 
-![Tela principal — Agenda de consultas](prototipos/tela-2.png)
+| Tela | Descrição |
+|---|---|
+| [Tela 1 — Agendar consulta](prototipos/tela-1.png) | Formulário para informar os dados do tutor, animal, veterinário, data e horário. |
+| [Tela 2 — Agenda de consultas](prototipos/tela-2.png) | Visualização dos atendimentos e acesso para iniciar um novo agendamento. |
+| [Tela 3 — Confirmação](prototipos/tela-3.png) | Mensagem de confirmação após o agendamento. |
 
 **Protótipo navegável no Figma:** [VetAgenda — Protótipo](https://www.figma.com/design/MFNmjmfzOT9kFjaNAnRxu6/PROTOTIPO-VETAGENDA?node-id=0-1&t=J24l9UDouscsRTm2-1)
 
-## Como este repositório funciona
+A descrição das telas, sua relação com os requisitos, a rastreabilidade e os princípios de usabilidade estão em [4.2.7 — Design de Interface](docs/4.2.7-design-de-interface.md).
 
-Cada seção do documento mora num arquivo dentro de `docs/`, com o número do modelo do IFPR no nome. Os diagramas ficam em `diagramas/`, em arquivos editáveis `.drawio` e imagens `.png`. As três telas do protótipo ficam em `prototipos/`.
+## Organização do repositório
 
-## O exemplo do BiblioTech
-
-A pasta [`exemplo-bibliotech/`](exemplo-bibliotech/) contém material de referência para a organização das seções. O conteúdo do VetAgenda foi elaborado para o problema e o escopo deste projeto.
+- `docs/`: seções da documentação do projeto, organizadas pela numeração do modelo do IFPR.
+- `diagramas/`: diagramas editáveis em `.drawio` e suas imagens em `.png`.
+- `prototipos/`: imagens das três telas do protótipo.
+- `exemplo-bibliotech/`: material de referência para organização das seções. O conteúdo do VetAgenda foi elaborado para o problema e o escopo deste projeto.
 
 ---
 
